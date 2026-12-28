@@ -91,23 +91,6 @@
 
 ---
 
-### 🏗️ Enterprise Development Experience
-
-| Domain | Experience |
-| :--- | :--- |
-| ERP Systems | Enterprise modules and business workflows |
-| Accounting | Ledgers, vouchers, payments and financial transactions |
-| Inventory | Stock management, batch tracking and part requirements |
-| Procurement | Purchase orders, supplier management and invoices |
-| Sales | Quotations, sales orders, invoices and returns |
-| Workshop Management | Job cards, diagnostics, technician assignments and QC |
-| HRMS | Employee management and leave management |
-| Security | JWT authentication and role-based access control |
-| Database Engineering | Stored procedures, TVPs and transaction management |
-| UI Engineering | Responsive dashboards and reusable components |
-
----
-
 ### 🧠 Currently Exploring
 
 - AI Agents & LLM Integration
